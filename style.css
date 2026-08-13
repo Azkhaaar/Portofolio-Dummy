@@ -1,0 +1,138 @@
+/* =========================================
+   Reset Dasar & Variabel Standar Industri
+========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6; /* Warna latar belakang abu-abu terang */
+    color: #333;
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* =========================================
+   Bagian 1: Tata Letak Profil (Foto | Teks)
+========================================= */
+.profile-section {
+    display: flex;
+    align-items: center; /* Meratakan foto dan teks di tengah secara vertikal */
+    gap: 30px; /* Jarak antara foto dan teks */
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Membuat foto menjadi lingkaran */
+    object-fit: cover;
+    border: 4px solid #24292e; /* Garis tepi senada dengan tema GitHub */
+}
+
+.profile-description h1 {
+    font-size: 28px;
+    color: #111;
+    margin-bottom: 5px;
+}
+
+.profile-description h2 {
+    font-size: 16px;
+    color: #666;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+/* Garis Pemisah (Divider) */
+.divider {
+    margin: 40px 0;
+    border: 0;
+    height: 1px;
+    background: #e1e4e8;
+}
+
+/* =========================================
+   Bagian 2: Daftar Proyek (Model Card / Thumbnail Atas)
+========================================= */
+.section-title {
+    margin-bottom: 25px;
+    font-size: 22px;
+    color: #111;
+}
+
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* Jarak antar kartu proyek */
+}
+
+/* Membentuk struktur kartu */
+.project-card {
+    display: flex;
+    flex-direction: column; /* Mengubah tata letak menjadi Atas-Bawah */
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e1e4e8;
+    overflow: hidden; /* Memastikan gambar tidak meluber keluar dari sudut melengkung */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Mengatur gambar besar di atas (Thumbnail) */
+.project-thumbnail {
+    width: 100%;
+    height: 250px; /* Tinggi seragam untuk semua gambar proyek */
+    object-fit: cover; /* Mencegah gambar menjadi gepeng/distorsi */
+    border-bottom: 1px solid #e1e4e8; /* Garis pemisah antara gambar dan teks */
+}
+
+/* Membungkus teks dan tombol di bawah gambar */
+.project-content {
+    padding: 25px; /* Memberikan ruang napas / margin dalam */
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Jarak antara Judul, Deskripsi, dan Tombol */
+}
+
+.project-content h3 {
+    font-size: 20px;
+    color: #0366d6;
+}
+
+.project-content p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Tombol Tautan GitHub */
+.btn-github {
+    align-self: flex-start; /* Mencegah tombol meregang sepanjang lebar kartu */
+    background: #24292e; 
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btn-github:hover {
+    background: #000000;
+}
